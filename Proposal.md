@@ -15,7 +15,12 @@ For plotting:
 For Farming: 
 
 
-## Why & How? 
+## Expected rewarding
+Assuming we have 50 PB SSD disks, the expected time for rewarding is 3 months for 1 XCH ($70).  
+
+Cost: 
+SSD disk (20TB each): $1,250,000 USD for 250 SSD Disks
+
 
 # Design
 
