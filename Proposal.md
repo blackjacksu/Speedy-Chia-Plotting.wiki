@@ -16,8 +16,11 @@ When k=32, meaning there are 2^32 entries in each table, 7 tables in total will 
 Temporary space is approximately 5~6 times the final plot size
 
 Temporary space required: (~3.75 * k * 2^k Bytes)
+
 Final Plot File Size: (~0.762 * k * 2^k Bytes)
+
 k = 32: T_size= 515 (GB), F_size = 104.7 (GB)
+
 k = 33: T_size= 1063 (GB), F_size = 216 (GB)
 
 ### For plotting: 
