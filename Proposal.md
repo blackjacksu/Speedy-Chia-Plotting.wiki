@@ -26,11 +26,11 @@ k = 33: T_size= 1063 (GB), F_size = 216 (GB)
 ### For plotting: 
 Time: 16 hours (957 mins) for each plot with k=32 using the following computer spec.
 
-Processor: AMD Ryzen 5 3600 6-Core Processor
+* Processor: AMD Ryzen 5 3600 6-Core Processor
 
-Memory: G-Skill 64 GB DDR4 3000MHz
+* Memory: G-Skill 64 GB DDR4 3000MHz
 
-Storage: GIGABYTE AORUS NVMe Gen4 SSD 1 TB
+* Storage: GIGABYTE AORUS NVMe Gen4 SSD 1 TB
 
 Assuming we initiate our plot with k = 32 (F_size = 101 GB), the expected plotting time in total will be:
 
