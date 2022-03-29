@@ -24,14 +24,21 @@ k = 32: T_size= 515 (GB), F_size = 101.4 (GB)
 k = 33: T_size= 1063 (GB), F_size = 216 (GB)
 
 ### For plotting: 
-Time: 6-7 hours for each plot with k=32 using the following computer spec.
-CPU:
-memory:
-Disk: SSD
+Time: 16 hours (957 mins) for each plot with k=32 using the following computer spec.
+
+Processor: AMD Ryzen 5 3600 6-Core Processor
+
+Memory: G-Skill 64 GB DDR4 3000MHz
+
+Storage: GIGABYTE AORUS NVMe Gen4 SSD 1 TB
 
 Assuming we initiate our plot with k = 32 (F_size = 101 GB), the expected plotting time in total will be:
-50 PB plots => 50,000,000 (GB) / 101 (GB) * 6.5 (hours) = 3,217,821 (hours)
-400 PB plots => 400,000,000 (GB) / 101 (GB) * 6.5 (hours) = 25,742,574 (hours)
+
+50 PB plots => 50,000,000 (GB) / 101 (GB) * 16 (hours) = 7,920,792 (hours) ~ 11001 months
+
+400 PB plots => 400,000,000 (GB) / 101 (GB) * 16 (hours) = 63,366,336 (hours) ~ 88008 months
+
+* Multithreading will eliminate the plot time with parallelism.
 
 ### For Farming: 
 Expected rewarding (According to current network space)
