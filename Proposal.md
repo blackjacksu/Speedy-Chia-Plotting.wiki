@@ -24,9 +24,11 @@ k = 32: T_size= 515 (GB), F_size = 104.7 (GB)
 k = 33: T_size= 1063 (GB), F_size = 216 (GB)
 
 ### For plotting: 
-Assuming we have 50 PB plot, the expected plotting time with (6-7 hours for each plot).
+Time: 6-7 hours for each plot with k=32 depending on the hardware (Disk, CPU, memory) used.
 
-Assuming we have 400 PB plot, the expected plotting time with (6-7 hours for each plot).
+Assuming we initiate our plot with k = 32 (F_size = 104 GB), the expected plotting time in total will be:
+50 PB plots => 
+400 PB plots => 
 
 ### For Farming: 
 Expected rewarding (According to current network space)
