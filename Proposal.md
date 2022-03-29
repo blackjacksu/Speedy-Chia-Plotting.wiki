@@ -9,6 +9,7 @@ Chia network core element:
 * Consensus algorithm: VDF
 
 ![Plot table](https://github.com/blackjacksu/Speedy-Chia-Plotting/blob/main/Picture/Chia_Plot_Table.jpg)
+![VDF](https://github.com/blackjacksu/Speedy-Chia-Plotting/blob/main/Picture/Chia_VDF.jpg)
 
 
 ## Statistic
