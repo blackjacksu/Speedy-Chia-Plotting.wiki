@@ -85,8 +85,11 @@ Plot example:
 
 
 
-The plotting process can be analogous to using the disk as a memory. 
-So if I could reduce the disk I/O operation, I could speed up the plotting process.
+The plotting process can be analogous to using the disk as a memory. During plotting, multiple disk write and wipe-out is operating. If I could eliminate the disk operation within the plotting process, I could reduce the plotting time. I am proposing a circuit to speed up the plotting process by reducing the disk operation. 
+
+Two possible methods:
+1. Faster on-chip sorting circuit
+2. Embedded the f1, f2, ... f7 function in the circuit
 
 # Possible attack
 ## Hellman attack
