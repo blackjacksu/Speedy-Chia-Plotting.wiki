@@ -8,6 +8,7 @@ Chia network core element:
 * Plotting -> Farming -> Verifying
 * Consensus algorithm: VDF
 
+
 ## Statistic
 Chia coin price: ~$70 USD
 
