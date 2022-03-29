@@ -76,8 +76,12 @@ Farm:
 ## Motivation
 The plotting stage is a huge disk I/O related stage. 
 1. Forward propagation phase
+- The purpose of the forward propagation phase is to compute all tables where the matching conditions are met
 2. Backpropagation phase
+- The purpose of the backpropagation step is to remove data which is not useful for finding proofs
 3. Compression phase
+- The purpose of phase 3 is to convert from the (pos, offset) format, which requires tables
+to be sorted according to their bucket_ids for retrieval, to a double pointer format
 4. Checkpoints phase
 
 Plot example:
