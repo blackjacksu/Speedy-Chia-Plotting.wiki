@@ -37,4 +37,6 @@ The plotting stage is a huge disk I/O related stage. So if I could reduce the di
 
 
 # Possible attack
+## Hellman attack
 
+## Construct plot after receiving challenge attack
