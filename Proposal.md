@@ -1,3 +1,5 @@
+
+***
 Author: TING-WEI SU 
 
 Email: willytwsu@tamu.edu
@@ -72,3 +74,7 @@ The plotting process can be analogous to using the disk as a memory.
 ## Hellman attack
 
 ## Construct plot after receiving challenge attack
+
+***
+
+***
