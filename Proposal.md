@@ -17,10 +17,24 @@ Assuming we have 400 PB SSD disks, the expected plotting time with (6-7 hours fo
 
 ### For Farming: 
 Expected rewarding (According to current network space)
-Assuming we have 50 PB SSD disks, the expected time for rewarding is 3 months for 1 XCH ($70).  
+Assuming we have 50 PB plot, the expected time for rewarding is 3 months for 1 XCH ($70).  
 Cost: 
-SSD disk (20TB each): $1,250,000 USD for 250 SSD Disks
+SSD disk (20TB each): $1,250,000 x 6 USD for 250 x 6 SSD Disks
 
-Assuming we have 400 PB SSD disks, the expected time for rewarding is 1 month for 1 XCH ($70).  
+Assuming we have 400 PB plot, the expected time for rewarding is 1 month for 1 XCH ($70).  
 Cost: 
-SSD disk (20TB each): $10,000,000 USD for 20,000 SSD Disks
+SSD disk (20TB each): $10,000,000 x 6 USD for 20,000 x 6 SSD Disks
+
+
+# Speedy plotting
+## Motivation
+The plotting stage is a huge disk I/O related stage. So if I could reduce the disk I/O operation, I could speed up the plotting process.
+
+## Methods
+
+
+## Environment setup
+
+
+# Possible attack
+
