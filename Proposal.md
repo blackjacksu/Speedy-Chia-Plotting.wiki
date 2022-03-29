@@ -60,11 +60,26 @@ Cost:
 SSD disk (20TB each): $60,000,000 USD for 120,000 SSD Disks
 
 ### Plotting vs Farming
-Plot               Farm
+Plot: 
+* Disk table generation
+* Required huge CPU computing resource
+* SSD is recommended 
+
+
+Farm:
+* Disk table lookup for proof
+* Little CPU resource
+* HDD is recommended
+
 
 
 ## Motivation
-The plotting stage is a huge disk I/O related stage. So if I could reduce the disk I/O operation, I could speed up the plotting process.
+The plotting stage is a huge disk I/O related stage. 
+1. Forward propagation phase
+2. Backpropagation phase
+3. Compression phase
+4. Checkpoints phase
+So if I could reduce the disk I/O operation, I could speed up the plotting process.
 
 ## Methods
 The plotting process can be analogous to using the disk as a memory. 
