@@ -19,16 +19,19 @@ Temporary space required: (~3.75 * k * 2^k Bytes)
 
 Final Plot File Size: (~0.762 * k * 2^k Bytes)
 
-k = 32: T_size= 515 (GB), F_size = 104.7 (GB)
+k = 32: T_size= 515 (GB), F_size = 101.4 (GB)
 
 k = 33: T_size= 1063 (GB), F_size = 216 (GB)
 
 ### For plotting: 
-Time: 6-7 hours for each plot with k=32 depending on the hardware (Disk, CPU, memory) used.
+Time: 6-7 hours for each plot with k=32 using the following computer spec.
+CPU:
+memory:
+Disk: SSD
 
-Assuming we initiate our plot with k = 32 (F_size = 104 GB), the expected plotting time in total will be:
-50 PB plots => 
-400 PB plots => 
+Assuming we initiate our plot with k = 32 (F_size = 101 GB), the expected plotting time in total will be:
+50 PB plots => 50,000,000 (GB) / 101 (GB) * 6.5 (hours) = 3,217,821 (hours)
+400 PB plots => 400,000,000 (GB) / 101 (GB) * 6.5 (hours) = 25,742,574 (hours)
 
 ### For Farming: 
 Expected rewarding (According to current network space)
