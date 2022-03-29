@@ -35,7 +35,7 @@ k = 32: T_size= 515 (GB), F_size = 101.4 (GB)
 
 k = 33: T_size= 1063 (GB), F_size = 216 (GB)
 
-### For plotting: 
+### For Plotting: 
 Time: 16 hours (957 mins) for each plot with k=32 using the following computer spec.
 
 * Processor: AMD Ryzen 5 3600 6-Core Processor
@@ -62,11 +62,11 @@ Assuming we have 400 PB plot, the expected time for rewarding is 1 month for 1 X
 Cost: 
 SSD disk (20TB each): $60,000,000 USD for 120,000 SSD Disks
 
+### Plotting vs Farming
 
 
 
 
-## Environment setup
 
 
 # Possible attack
