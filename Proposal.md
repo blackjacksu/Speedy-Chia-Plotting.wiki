@@ -79,11 +79,9 @@ The plotting stage is a huge disk I/O related stage.
 2. Backpropagation phase
 3. Compression phase
 4. Checkpoints phase
-So if I could reduce the disk I/O operation, I could speed up the plotting process.
 
-## Methods
 The plotting process can be analogous to using the disk as a memory. 
-
+So if I could reduce the disk I/O operation, I could speed up the plotting process.
 
 # Possible attack
 ## Hellman attack
