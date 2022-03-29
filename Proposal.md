@@ -10,11 +10,6 @@ Chia network core element:
 
 ![Plot table](https://github.com/blackjacksu/Speedy-Chia-Plotting/blob/main/Picture/Chia_Plot_Table.jpg)
 ![VDF](https://github.com/blackjacksu/Speedy-Chia-Plotting/blob/main/Picture/Chia_VDF.jpg)
-## Motivation
-The plotting stage is a huge disk I/O related stage. So if I could reduce the disk I/O operation, I could speed up the plotting process.
-
-## Methods
-The plotting process can be analogous to using the disk as a memory. 
 
 ## Statistic
 Chia coin price: ~$70 USD
@@ -63,10 +58,14 @@ Cost:
 SSD disk (20TB each): $60,000,000 USD for 120,000 SSD Disks
 
 ### Plotting vs Farming
+Plot               Farm
 
 
+## Motivation
+The plotting stage is a huge disk I/O related stage. So if I could reduce the disk I/O operation, I could speed up the plotting process.
 
-
+## Methods
+The plotting process can be analogous to using the disk as a memory. 
 
 
 # Possible attack
