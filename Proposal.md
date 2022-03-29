@@ -81,7 +81,7 @@ The plotting stage is a huge disk I/O related stage.
 4. Checkpoints phase
 
 Plot example:
-![Plot process draw](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1#G1KLPykbof-V4P6gvyaAW1o6CwupTRvksh)
+![Plot process draw io](https://github.com/blackjacksu/Speedy-Chia-Plotting/blob/main/Picture/Chia_Plot_Process.jpeg)
 
 The plotting process can be analogous to using the disk as a memory. 
 So if I could reduce the disk I/O operation, I could speed up the plotting process.
