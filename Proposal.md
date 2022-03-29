@@ -8,6 +8,8 @@ Chia network core element:
 * Plotting -> Farming -> Verifying
 * Consensus algorithm: VDF
 
+![Plot table](https://github.com/blackjacksu/Speedy-Chia-Plotting/blob/main/Picture/Chia_Plot_Table.jpg)
+
 
 ## Statistic
 Chia coin price: ~$70 USD
