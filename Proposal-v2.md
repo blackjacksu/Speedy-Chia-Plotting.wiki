@@ -1,7 +1,13 @@
 # What is Chia? 
-
+Chia is a decentralized consensus network that use Proof of Space as the fundamental consensus algorithm. Three kinds of people are included in the network. The farmer, persons who provide the storage space, the verifier, persons who request the information stored by farmer, and the investors, who hold the chia coin.
 
 # How does Chia protocol construct a proof of space? 
+Let's first talk about what is proof of space? When a person owning a storage disk with 1 GB, the person can request to join the network by implementing the network protocol to claim and tell the network that he or she has a storage disk with 1 GB. 
+How do we let the network know that you did actually hold a 1 GB storage space? 
+In order to prove you have 1 GB space, we could simply give you a 1GB file and tell you to store the file on your disk. When we need a specific segment of information in the file, we request it from you, you should be able to pull out the exact same information.
+
+
+
 
 # What does a farmer make a proof to the verifier?
 Assuming Alice is asking to Bob how many space he has 
