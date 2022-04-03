@@ -6,6 +6,32 @@ Let's first talk about what is proof of space? When a person owning a storage di
 How do we let the network know that you did actually hold a 1 GB storage space? 
 In order to prove you have 1 GB space, we could simply give you a 1GB file and tell you to store the file on your disk. When we need a specific segment of information in the file, we request it from you, you should be able to pull out the exact same information.
 
+In order to understand the proof of space concept, several terms has to be address first:
+
+### Signage Point
+
+### Infusion Point
+
+
+### Timelord
+
+### Full Node
+
+### Farmer
+
+
+### Challenge chain
+
+### Reward Chain
+
+### How does the challenge generated, and by whom?
+
+### required iteration
+
+### signage point iteration 
+
+
+
 
 
 
