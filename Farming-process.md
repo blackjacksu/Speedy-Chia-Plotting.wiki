@@ -1,0 +1,1 @@
+# In this chapter, we will describe how the farmer is handling the challenge from the chain and how the farmer is to constructing a valid proof of space to get XCH rewards.
