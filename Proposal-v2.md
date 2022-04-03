@@ -24,19 +24,31 @@ In order to understand the proof of space concept, several terms has to be addre
 
 ### Reward Chain
 
+### Quality string 
+
+
 ### How does the challenge generated, and by whom?
 
 ### required iteration
 
 ### signage point iteration 
 
+### Plot filter 
 
 
+### Plot ID
+Each plot has a unique id that is addressed at the beginning of the plotting process. 
 
+### Format of Proof
+The proof is a list of 64 x-values, where each x-value is k bits long. For a k32 this is 256 bytes (2048 bits). 
 
 
 # What does a farmer make a proof to the verifier?
 Assuming Alice is asking to Bob how many space he has 
+
+### Construct the proof to the verifier with the challenge
+
+
 
 # Why do we need to plot the table before farming?
 Let's think of the example of bingo. We have to have the same format of the bingo table so that we can participate in the game. Mining Chia coin is like playing bingo with the network.
