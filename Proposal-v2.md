@@ -42,6 +42,9 @@ Each plot has a unique id that is addressed at the beginning of the plotting pro
 ### Format of Proof
 The proof is a list of 64 x-values, where each x-value is k bits long. For a k32 this is 256 bytes (2048 bits). 
 
+### Format of challenge
+The challenge is 256 bit hashes.
+
 
 # What does a farmer make a proof to the verifier?
 Assuming Alice is asking to Bob how many space he has 
