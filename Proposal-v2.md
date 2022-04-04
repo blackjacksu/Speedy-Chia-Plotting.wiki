@@ -1,3 +1,6 @@
+Google docs link: https://docs.google.com/document/d/e/2PACX-1vQPmx1haAd4kVW2XhYWK93dULtzv8Pew44CWqAOdm9q6qMFqsC2YmlUwelxI30JnjEzwEjdW9385wAt/pub
+
+
 # What is Chia? 
 Chia is a decentralized consensus network that use the combination of Proof of Space and Proof of time as the fundamental consensus algorithm. Three kinds of people are included in the network. The farmer, persons who provide the storage space, the verifier, persons who request the information stored by farmer, and the investors, who hold the chia coin.
 
